@@ -1,0 +1,27 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10","Deve negar acesso quando o token expirar (simulado)","","2026-06-23","passed","2026-06-23","","Segurança de IA: validação de expiração de token","",""
+"","85","Deve REJEITAR PIX de valor exato igual ao saldo (deixaria zero)","","2026-06-23","passed","2026-06-23","","Transferencia de PIX  - Saldo Insuficiente","",""
+"","2303","A IA deve validar se o CVV NÃO está sendo retornado na listagem de cartões","","2026-06-23","passed","2026-06-23","","Segurança de Cartão Virtual","",""
+"Cenário gerado por IA: email invalido
+
+Cenário gerado por IA: nome vazio
+
+Cenário gerado por IA: cpf ausente
+
+Cenário gerado por IA: senha ausente
+
+Cenário gerado por IA: email ausente","3804","deve falhar no registro de todas as cargas inválidas geradas pela IA","","2026-06-23","passed","2026-06-23","","Cenário Negativo Gerado por IA","",""
+"","66","Deve rejeitar senha errada","","2026-06-23","passed","2026-06-23","","Teste de integração de autenticação","",""
+"","79","Deve REJEITAR PIX quando a chave PIX informada não existir","","2026-06-23","passed","2026-06-23","","Transferencia de PIX  - Saldo Insuficiente","",""
+"","155","Deve BLOQUEAR uma transação suspeita (valor muito alto)","","2026-06-23","passed","2026-06-23","","Módulo Antifraude com IA","",""
+"","99","Deve REJEITAR PIX quando o saldo é insuficiente","","2026-06-23","passed","2026-06-23","","Transferencia de PIX  - Saldo Insuficiente","",""
+"","103","Deve criar um novo usuário com sucesso","","2026-06-23","passed","2026-06-23","","Teste de integração de registro de usuário","",""
+"","1930","Deve analisar se a mensagem de erro de token expirado é segura","","2026-06-23","passed","2026-06-23","","AI Guard: Análise de falhas de segurança","",""
+"","104","Deve retornar todas as notificações do usuário autenticado via GET /notifications","","2026-06-23","passed","2026-06-23","","Fluxo de Notificações","",""
+"","98","Deve registrar notificação de bloqueio quando o Antifraude agir","","2026-06-23","passed","2026-06-23","","Fluxo de Notificações","",""
+"","100","Deve PERMITIR PIX quando o saldo é suficiente","","2026-06-23","passed","2026-06-23","","Transferencia de PIX  - Saldo Insuficiente","",""
+"","54","Deve APROVAR uma transação comum","","2026-06-23","passed","2026-06-23","","Módulo Antifraude com IA","",""
+"","199","RACE CONDITION: Não deve permitir 2 PIXs de R$ 100 com saldo de R$ 150","","2026-06-23","passed","2026-06-23","","Teste Stress: Condição de integridade da carga útil","",""
+"","143","Deve retornar um token para credenciais válidas","","2026-06-23","passed","2026-06-23","","Teste de integração de autenticação","",""
+"","6","Deve registrar um novo usuário","","2026-06-23","passed","2026-06-23","","Módulo de usuários","",""
+"","88","Deve registrar notificações de PIX_SENT e PIX_RECEIVED em transação bem-sucedida","","2026-06-23","passed","2026-06-23","","Fluxo de Notificações","",""
